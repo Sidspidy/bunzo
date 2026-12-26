@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@theme {
+  /* Bunzo Brand Colors */
+  --color-bunzo-orange: #F47B35;
+  --color-bunzo-orange-hover: #E06620;
+  --color-bunzo-red: #D94C36;
+  --color-bunzo-cream: #FFF7EB;
+  --color-bunzo-surface: #F8EBD7;
+  --color-bunzo-surface-deep: #EFE0C7;
+  --color-bunzo-dark: #33251F;
+  --color-bunzo-muted: #806D61;
+  --color-bunzo-green: #7DA76C;
+  --color-bunzo-green-dark: #5F884E;
+  --color-bunzo-white: #FFFFFF;
+
+  /* Typography */
+  --font-display: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+
+  /* Warm Shadows */
+  --shadow-warm-sm: 0 4px 16px -4px rgba(51, 37, 31, 0.14);
+  --shadow-warm-md: 0 12px 32px -8px rgba(51, 37, 31, 0.22);
+  --shadow-warm-lg: 0 24px 60px -16px rgba(51, 37, 31, 0.28);
+  --shadow-orange-glow: 0 12px 26px -8px rgba(51, 37, 31, 0.24);
+  --shadow-green-glow: 0 14px 30px -8px rgba(125, 167, 108, 0.42);
+
+  /* Border Radius */
+  --radius-card: 1.5rem;
+  --radius-pill: 9999px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-bunzo-orange);
+    color: var(--color-bunzo-cream);
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: var(--color-bunzo-orange);
+    color: var(--color-bunzo-cream);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Reusable Design System Utilities */
+.font-display {
+  font-family: var(--font-display);
+}
+
+.shadow-warm-sm {
+  box-shadow: var(--shadow-warm-sm);
+}
+
+.shadow-warm-md {
+  box-shadow: var(--shadow-warm-md);
+}
+
+.shadow-warm-lg {
+  box-shadow: var(--shadow-warm-lg);
+}
+
+.shadow-orange-glow {
+  box-shadow: var(--shadow-orange-glow);
+}
+
+.shadow-green-glow {
+  box-shadow: var(--shadow-green-glow);
+}
+
+/* Subtle warm dot grid pattern for editorial hero & market sections */
+.bg-cream-dots {
+  background-image: radial-gradient(rgba(255, 247, 235, 0.14) 1.35px, transparent 1.35px);
+  background-size: 24px 24px;
+}
+
+/* Hide main browser scrollbar cleanly while keeping smooth scrolling active */
+html,
+body {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE / old Edge */
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* Hide scrollbars cleanly where needed (horizontal filter rails) */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

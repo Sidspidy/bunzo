@@ -1,0 +1,699 @@
+# BUNZO — Complete Full-Stack Food & Grocery Website
+
+Act as a world-class product designer, senior React developer, UI/UX engineer and full-stack software architect.
+
+Build a premium, visually impressive, fully functional food ordering and grocery shopping website called **BUNZO**.
+
+This is a fictional brand created for a professional developer portfolio. It should look and feel like a polished commercial product, not a basic tutorial project or generic e-commerce template.
+
+The website has TWO main experiences:
+
+1. **Bunzo Restaurant** — burgers, pizzas, fries, chicken, drinks, desserts and customizable food.
+2. **Bunzo Grocery Shop** — a small, beautiful physical-shop-inspired grocery shopping experience.
+
+Both experiences must share the same brand identity, navigation, account system and shopping cart.
+
+Do not implement AI features, AI recommendations, recipe generation, fridge scanning or other AI concepts in this phase.
+
+---
+
+# 1. BRAND IDENTITY
+
+Brand name: BUNZO
+
+Tagline: Eat. Explore. Create.
+
+Brand personality:
+- Playful
+- Friendly
+- Energetic
+- Premium
+- Modern
+- Food-focused
+
+The brand has an animated burger-chef mascot named Bunzo.
+
+Use the provided Bunzo logo and mascot assets when available. Keep the mascot's appearance consistent throughout the website.
+
+Bunzo should appear in selected locations:
+- Homepage hero.
+- Empty cart.
+- Shopping success states.
+- Small contextual interactions.
+- Checkout confirmation.
+
+Do not overuse the mascot.
+
+# 2. DESIGN SYSTEM
+
+Create a consistent, professional design system.
+
+### Brand colors
+
+Primary orange: #F47B35
+
+Secondary tomato red: #D94C36
+
+Cream background: #FFF7EB
+
+Light cream surface: #F8EBD7
+
+Dark text: #33251F
+
+Secondary text: #806D61
+
+Fresh green: #7DA76C
+
+White: #FFFFFF
+
+Use orange as the primary action color.
+
+Use cream backgrounds, dark brown typography and subtle warm shadows.
+
+Avoid excessive gradients, neon colors and unnecessary glassmorphism.
+
+### Typography
+
+Headings: Space Grotesk
+
+Body: Inter
+
+Use bold, expressive headings and readable body text.
+
+### UI styling
+
+- Rounded cards.
+- Premium food photography.
+- Consistent spacing.
+- Soft shadows.
+- Clean alignment.
+- Beautiful product presentation.
+- Carefully designed empty states.
+- Consistent button styles.
+- Smooth transitions.
+- High-quality hover interactions.
+
+The website should feel like one premium food brand, not separate templates.
+
+# 3. TECHNOLOGY STACK
+
+### Frontend
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- React Router
+- Framer Motion / Motion
+- GSAP + ScrollTrigger for selected advanced animations
+- React Three Fiber / Three.js only where genuine 3D interactions improve the experience
+- TanStack Query for server state
+- Zustand for shared cart and UI state
+- React Hook Form + Zod for forms
+
+Do not use Next.js.
+
+### Backend
+
+- NestJS
+- PostgreSQL
+- Prisma ORM
+- REST APIs
+- JWT authentication
+- Role-based authorization
+- DTO validation
+- Swagger API documentation
+
+### Other
+
+- Cloudinary for image management.
+- ESLint and Prettier.
+- Environment-based configuration.
+
+Use a clean, modular and maintainable architecture.
+
+# 4. WEBSITE NAVIGATION
+
+Create a premium desktop navigation bar.
+
+Left:
+- Bunzo logo.
+
+Center:
+- Home
+- Restaurant
+- Grocery
+- About
+
+Right:
+- Search
+- Favorites
+- Account
+- Shopping Cart
+
+The navigation should remain consistent across all customer-facing pages.
+
+Use a compact sticky navigation on scroll.
+
+For mobile, implement a responsive header and bottom navigation where appropriate.
+
+# 5. HOMEPAGE
+
+Create a visually impressive, wide desktop homepage.
+
+The homepage should have the following sections.
+
+### Section 1: Hero
+
+Create a large cinematic hero section.
+
+Visual:
+- Warm cream/orange background.
+- Large Bunzo mascot.
+- Beautiful oversized burger.
+- Floating food elements.
+- Premium typography.
+
+Headline:
+
+"Your Cravings Have Found Their Home."
+
+Supporting text:
+
+"Delicious food, fresh groceries and everything you love."
+
+Two primary buttons:
+
+- Explore Restaurant
+- Visit Grocery Shop
+
+Use smooth entrance animations and subtle food movements.
+
+### Section 2: Explore Our Worlds
+
+Two large visual sections:
+
+Restaurant:
+- Food photography.
+- Orange visual accents.
+- Explore Menu button.
+
+Grocery:
+- Fresh vegetables and grocery imagery.
+- Green visual accents.
+- Visit Shop button.
+
+### Section 3: Popular Cravings
+
+Show popular burgers, pizzas, fries and drinks.
+
+Use premium product cards.
+
+Each card should include:
+- Product image.
+- Name.
+- Short description.
+- Price.
+- Rating.
+- Add button.
+
+### Section 4: Burger Builder Preview
+
+Show a visually attractive burger with separated ingredients.
+
+Add a button:
+
+"Build Your Burger"
+
+### Section 5: Visit Bunzo Market
+
+Show a small physical grocery shop environment.
+
+Use visual previews of:
+- Vegetable baskets.
+- Freezer.
+- Bakery racks.
+- Grocery shelves.
+
+### Section 6: Brand Story
+
+Introduce Bunzo and its food-loving personality.
+
+### Section 7: Footer
+
+Include navigation, customer support, social links and brand information.
+
+# 6. RESTAURANT EXPERIENCE
+
+The restaurant should feel like a premium modern restaurant website.
+
+## Restaurant Menu Page
+
+Create a wide desktop layout.
+
+Include:
+- Attractive page heading.
+- Food category navigation.
+- Search.
+- Filters.
+- Product grid.
+- Popular items.
+- Special offers.
+
+Categories:
+
+- Burgers
+- Pizzas
+- French Fries
+- Chicken
+- Sandwiches
+- Wraps
+- Drinks
+- Desserts
+- Combos
+
+Product cards should have large, high-quality food imagery.
+
+Avoid cramped layouts.
+
+## Food Detail Page
+
+IMPORTANT DESIGN REQUIREMENT:
+
+Food details should look like a beautiful restaurant menu card, not a conventional e-commerce product page.
+
+Layout:
+
+Left:
+- Large food photograph.
+- Supporting food images where useful.
+
+Right:
+- Food name.
+- Rating.
+- Price.
+- Description.
+- Ingredients.
+- Customization options.
+- Quantity selector.
+- Add to Cart button.
+
+Use attractive typography and spacious composition.
+
+## Burger Builder
+
+Create an interactive burger customization experience.
+
+Show the burger in a large visual area.
+
+Allow users to select:
+
+- Bun.
+- Patty.
+- Cheese.
+- Lettuce.
+- Tomato.
+- Sauces.
+- Additional toppings.
+
+Show the selected ingredients visually.
+
+Update the price dynamically.
+
+Add the completed burger to the cart.
+
+Use animations when ingredients are added or removed.
+
+# 7. GROCERY SHOP EXPERIENCE
+
+IMPORTANT:
+
+Do NOT create a huge supermarket.
+
+Create a beautiful, compact, premium neighbourhood grocery shop.
+
+It should look like a real physical grocery store, with products displayed in physical containers and fixtures.
+
+Use the same Bunzo brand identity and color system.
+
+## Grocery Shop Homepage
+
+Create an immersive shop-inspired interface.
+
+The main visual should represent a small grocery shop.
+
+Include these physical sections:
+
+### A. Fresh Produce
+
+- Wooden open baskets.
+- Fresh vegetables.
+- Fruits.
+- Herbs.
+
+Products should appear physically arranged in baskets.
+
+Clicking a basket opens its product collection.
+
+### B. Meat & Frozen Foods
+
+- Compact glass-door freezer.
+- Chicken.
+- Meat.
+- Seafood.
+- Frozen food products.
+
+Clicking the freezer opens the relevant products.
+
+### C. Bakery
+
+- Wooden bread racks.
+- Burger buns.
+- Sandwich bread.
+- Croissants.
+- Bakery products.
+
+### D. Grocery Essentials
+
+- Wall shelves.
+- Product racks.
+- Sauce bottles.
+- Cheese.
+- Flour.
+- Pasta.
+- Spices.
+- Oils.
+- Packaged grocery items.
+
+Each section should have interactive hotspots or clickable visual elements.
+
+### Grocery shopping modes
+
+Implement two ways to shop:
+
+1. Explore Shop — visually explore the physical-shop-inspired layout.
+2. Quick Shop — conventional product browsing with search, filters and category navigation.
+
+Do not force customers to navigate every physical section.
+
+## Grocery Category Page
+
+Display products in an organized grid.
+
+Include:
+- Product image.
+- Product name.
+- Unit or weight.
+- Price.
+- Availability.
+- Quantity controls.
+- Add to Basket.
+
+## Grocery Product Details
+
+Create a clean product detail panel or page.
+
+Include:
+- Product image.
+- Name.
+- Description.
+- Price per unit.
+- Available quantity.
+- Quantity selector.
+- Add to Basket.
+
+# 8. SHARED SHOPPING CART
+
+Restaurant and grocery products must use ONE shared cart.
+
+The cart should distinguish between:
+
+- Restaurant Items.
+- Grocery Items.
+
+Include:
+- Product images.
+- Names.
+- Customization details.
+- Quantity controls.
+- Remove option.
+- Subtotal.
+- Discounts.
+- Delivery fee.
+- Final total.
+
+Cart interactions must update immediately.
+
+Show animated feedback when an item is added.
+
+Persist the cart appropriately for returning visitors.
+
+# 9. CHECKOUT
+
+Create a premium checkout experience.
+
+Sections:
+
+1. Customer information.
+2. Delivery address.
+3. Delivery method.
+4. Order summary.
+5. Promo code.
+6. Payment simulation.
+7. Place Order.
+
+This is a portfolio demonstration project.
+
+Do not integrate real payment processing.
+
+Create a simulated successful order experience.
+
+# 10. ORDER CONFIRMATION
+
+After checkout:
+
+- Show a beautiful success animation.
+- Display the order number.
+- Show purchased products.
+- Show total amount.
+- Show simulated order status.
+- Include Bunzo's celebration animation.
+- Provide Continue Shopping button.
+
+# 11. CUSTOMER ACCOUNT
+
+Create:
+
+- Login page.
+- Registration page.
+- Profile page.
+- Saved addresses.
+- Order history.
+- Favorites.
+- Account settings.
+
+Use consistent Bunzo styling.
+
+# 12. ADMIN DASHBOARD
+
+Create a separate professional admin interface.
+
+Pages:
+
+- Dashboard Overview.
+- Restaurant Menu Management.
+- Grocery Product Management.
+- Category Management.
+- Grocery Section Management.
+- Orders Management.
+- Inventory Management.
+- Customer Management.
+- Promotions.
+- Settings.
+
+Dashboard overview should include:
+- Total orders.
+- Revenue.
+- Customers.
+- Popular products.
+- Recent orders.
+- Sales charts.
+- Restaurant vs grocery sales.
+
+The admin dashboard should be functional and connected to the backend.
+
+# 13. ANIMATION REQUIREMENTS
+
+Animations are a major priority.
+
+Use animation purposefully.
+
+Examples:
+
+- Hero mascot entrance.
+- Floating food elements.
+- Scroll-triggered section reveals.
+- Smooth navigation transitions.
+- Product card hover effects.
+- Food image zoom.
+- Add-to-cart animation.
+- Flying food into basket.
+- Cart count animation.
+- Burger ingredient assembly.
+- Grocery section interactions.
+- Checkout success animation.
+
+Use GSAP for complex scroll-based sequences.
+
+Use Motion for component transitions and micro-interactions.
+
+Avoid excessive animation that damages usability or performance.
+
+Respect reduced-motion accessibility settings.
+
+# 14. RESPONSIVE DESIGN
+
+Design desktop-first, but ensure excellent responsive behavior.
+
+Desktop:
+- Wide layouts.
+- Large food visuals.
+- Spacious sections.
+- Premium navigation.
+
+Tablet:
+- Adapted grids.
+- Simplified layouts.
+- Touch-friendly controls.
+
+Mobile:
+- Compact navigation.
+- Optimized product cards.
+- Touch-friendly interactions.
+- Responsive cart.
+- Simplified grocery shop navigation.
+
+Do not simply shrink the desktop design.
+
+# 15. FUNCTIONAL REQUIREMENTS
+
+Every visible button must work.
+
+Implement:
+- Authentication.
+- Product search.
+- Category filtering.
+- Product details.
+- Burger customization.
+- Favorites.
+- Cart operations.
+- Quantity updates.
+- Checkout validation.
+- Order creation.
+- Order history.
+- Admin CRUD.
+- Inventory updates.
+- Role-based access.
+
+Use realistic fictional product data.
+
+Do not use placeholder buttons that do nothing.
+
+Do not hardcode dynamic business data in frontend components.
+
+# 16. QUALITY REQUIREMENTS
+
+The final result must:
+
+- Look like a premium commercial website.
+- Have consistent visual identity.
+- Use high-quality food images.
+- Avoid generic template styling.
+- Have excellent typography.
+- Have clean spacing and alignment.
+- Have polished loading states.
+- Have useful error messages.
+- Have responsive interactions.
+- Have no broken routes.
+- Have no nonfunctional buttons.
+- Have no console errors.
+
+Prioritize visual quality and usability equally.
+
+# 17. DEVELOPMENT WORKFLOW
+
+Do not generate the entire application in one rushed step.
+
+Follow this sequence:
+
+PHASE 1 — Design Foundation
+- Brand styles.
+- Typography.
+- Colors.
+- Shared components.
+- Navigation.
+- Homepage.
+
+PHASE 2 — Restaurant
+- Menu.
+- Category browsing.
+- Food details.
+- Burger builder.
+
+PHASE 3 — Grocery
+- Shop environment.
+- Physical grocery sections.
+- Category browsing.
+- Product details.
+
+PHASE 4 — Shopping
+- Shared cart.
+- Checkout.
+- Order confirmation.
+
+PHASE 5 — Backend
+- NestJS modules.
+- PostgreSQL integration.
+- Prisma.
+- Authentication.
+- APIs.
+- Order management.
+
+PHASE 6 — Admin
+- Dashboard.
+- Product management.
+- Inventory.
+- Orders.
+
+PHASE 7 — Final Polish
+- Animations.
+- Responsive testing.
+- Accessibility.
+- Performance.
+- Error handling.
+- Deployment preparation.
+
+IMPORTANT WORKING INSTRUCTIONS:
+
+1. First inspect the existing project directory before making changes.
+2. If an existing application is present, understand its structure before modifying it.
+3. Do not overwrite existing working code unnecessarily.
+4. Maintain clean frontend/backend separation.
+5. Build reusable components.
+6. Keep the design system consistent.
+7. Complete and test each phase before moving to the next.
+8. Do not skip the visual design phase.
+9. Do not use Next.js.
+10. Do not introduce AI functionality in this scope.
+
+FIRST TASK:
+
+Start with PHASE 1 only.
+
+Create the complete Bunzo visual foundation and homepage.
+
+Before implementing the homepage, establish the design system and shared component styles.
+
+The homepage must be a polished, full-width desktop experience with premium food imagery, expressive typography, the Bunzo mascot and beautiful interactions.
+
+Do not proceed to the next phase until the homepage is visually complete and approved.
